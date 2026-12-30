@@ -41,7 +41,7 @@
 
 
 
-# 👋 Hello, I'm Alireza 🇮🇷
+# 👋 Hello, I'm Alireza
 
 💻 **Full-Stack Developer** | 🚀 **Backend Enthusiast** | 🎨 **Frontend Developer**
 
